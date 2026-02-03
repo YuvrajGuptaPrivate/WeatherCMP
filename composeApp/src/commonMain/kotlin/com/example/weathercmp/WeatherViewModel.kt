@@ -1,7 +1,6 @@
 package com.example.weathercmp
 
 import WeatherRepository
-import androidx.lifecycle.ViewModel
 import com.example.weathercmp.model.WeatherResult
 import com.example.weathercmp.model.WeatherUiState
 import kotlinx.coroutines.CoroutineScope
@@ -13,7 +12,7 @@ import kotlinx.coroutines.launch
 
 class WeatherViewModel(
     private val repository: WeatherRepository
-): ViewModel() {
+) {
 
     private val viewModelScope =
         CoroutineScope(Dispatchers.Main + SupervisorJob())
